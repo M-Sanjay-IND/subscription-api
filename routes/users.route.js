@@ -2,6 +2,8 @@ import { Router } from "express";
 
 const usersRouter = Router();
 
+//Path => /app/v1/users/{/, :id, :id/update, :id/delete}
+
 usersRouter.get("/", (req, res) => {
     res.send({
         title: "Users",

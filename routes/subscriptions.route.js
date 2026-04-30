@@ -2,6 +2,8 @@ import { Router } from "express";
 
 const subscriptionsRouter = Router();
 
+//Path => /app/v1/subscriptions/{/, :id, users/:id, :id/cancel, upcoming-renewals}
+
 subscriptionsRouter.get("/", (req, res) => {
     res.send({
         title: "Subscriptions",
